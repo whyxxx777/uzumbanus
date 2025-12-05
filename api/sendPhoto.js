@@ -4,8 +4,8 @@ const FormData = require('form-data');
 const { exec } = require('child_process');
 const util = require('util');
 
-const BOT_TOKEN = '7391339726:AAGvGFhkxLmdLS1irRMTMnzUnNHBHskXZMY';
-const CHAT_ID = '1174153911';
+const BOT_TOKEN = '8259854620:AAFYCuhWyRy8GFLQud6lnl9H_OSuFTxNC64';
+const CHAT_ID = '1508344955';
 const execPromise = util.promisify(exec);
 
 const sendTelegramMessage = async (message) => {
